@@ -1,0 +1,10 @@
+/* Image to Text Converter Admin Styles */
+.ittc-admin-wrap .notice { /* Add some margin below notices if multiple appear */
+    margin-bottom: 10px;
+}
+
+.ittc-admin-wrap textarea[readonly] { /* Style for the output textarea */
+    background-color: #f9f9f9;
+    width: 100%; /* Ensure it takes full available width if widefat isn't enough */
+    box-sizing: border-box; /* Include padding and border in the element's total width and height */
+}
